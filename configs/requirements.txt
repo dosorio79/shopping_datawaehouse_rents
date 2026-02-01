@@ -1,0 +1,5 @@
+Faker==20.1.0
+pandas==2.0.2
+numpy==1.26.2
+psycopg2-binary==2.9.6
+SQLAlchemy==2.0.17
